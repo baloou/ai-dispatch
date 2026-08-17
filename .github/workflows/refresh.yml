@@ -1,0 +1,56 @@
+name: Refresh dispatch
+
+on:
+  schedule:
+    # 05:00 UTC = 07:00 Stockholm in summer (CEST), 06:00 in winter (CET).
+    # GitHub cron has no timezone support; shift to '0 6 * * *' if the
+    # winter hour bothers you.
+    - cron: "0 5 * * *"
+  workflow_dispatch: # lets you trigger a refresh by hand
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# never let two refreshes deploy at once
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      # X discovery goes through Exa via mcporter. If this step or the
+      # fetch fails, fetch.py logs it and returns no X items — the other
+      # three sources still publish.
+      - name: Set up Exa search
+        continue-on-error: true
+        run: |
+          npm install -g mcporter
+          mcporter config add exa https://mcp.exa.ai/mcp --scope home
+
+      - name: Collect
+        run: python3 fetch.py
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+
+      - id: deployment
+        uses: actions/deploy-pages@v4
+
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}

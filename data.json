@@ -1,0 +1,1345 @@
+{
+ "generated": 1786999230,
+ "items": [
+  {
+   "source": "hn",
+   "title": "Launch HN: Speko (YC S26) \u2013 OpenRouter for Voice AI",
+   "url": "https://speko.ai/",
+   "ts": 1786980978,
+   "metric": "77 points",
+   "blurb": null,
+   "extra_url": "https://news.ycombinator.com/item?id=49332751",
+   "extra_label": "48 comments"
+  },
+  {
+   "source": "hn",
+   "title": "MathCode, Mathematical Coding Agent",
+   "url": "https://math-ai-org.github.io/mathcode/",
+   "ts": 1786904230,
+   "metric": "115 points",
+   "blurb": null,
+   "extra_url": "https://news.ycombinator.com/item?id=49322330",
+   "extra_label": "29 comments"
+  },
+  {
+   "source": "hn",
+   "title": "Ask HN: Do you know of any company that went back to hand-written code?",
+   "url": "https://news.ycombinator.com/item?id=49318906",
+   "ts": 1786878347,
+   "metric": "104 points",
+   "blurb": null,
+   "extra_url": "https://news.ycombinator.com/item?id=49318906",
+   "extra_label": "120 comments"
+  },
+  {
+   "source": "hn",
+   "title": "AI Coding Without the Vibes",
+   "url": "https://peterbloem.nl/blog/craft-coding",
+   "ts": 1786876296,
+   "metric": "96 points",
+   "blurb": null,
+   "extra_url": "https://news.ycombinator.com/item?id=49318735",
+   "extra_label": "55 comments"
+  },
+  {
+   "source": "hn",
+   "title": "AI-Assisted GPU Porting of a 250k Line Legacy Weather Simulation Code",
+   "url": "https://arxiv.org/abs/2608.13122",
+   "ts": 1786833711,
+   "metric": "56 points",
+   "blurb": null,
+   "extra_url": "https://news.ycombinator.com/item?id=49314967",
+   "extra_label": "7 comments"
+  },
+  {
+   "source": "github",
+   "title": "soumatheusgomes/vibe-coding-toolkit",
+   "url": "https://github.com/soumatheusgomes/vibe-coding-toolkit",
+   "ts": 1786750891,
+   "metric": "171 stars",
+   "blurb": "A curated, battle-tested AI-coding toolkit: Claude Code plugins, subagent orchestration, quality gates, and ready-to-copy prompts, extracted from real production use.",
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "hn",
+   "title": "Show HN: LuaCAD \u2013 Parametric CAD Scripted in Lua",
+   "url": "https://luacad.ad-si.com",
+   "ts": 1786725802,
+   "metric": "105 points",
+   "blurb": null,
+   "extra_url": "https://news.ycombinator.com/item?id=49301215",
+   "extra_label": "25 comments"
+  },
+  {
+   "source": "hn",
+   "title": "Maximizing the value of your Claude Code sessions",
+   "url": "https://claude.com/blog/maximizing-the-value-of-your-claude-code-sessions",
+   "ts": 1786724121,
+   "metric": "317 points",
+   "blurb": null,
+   "extra_url": "https://news.ycombinator.com/item?id=49300800",
+   "extra_label": "182 comments"
+  },
+  {
+   "source": "hn",
+   "title": "Show HN: Graft \u2013 Claude Code hooks that cut grep tokens by 42%",
+   "url": "https://github.com/NanoNets/Graft",
+   "ts": 1786720922,
+   "metric": "39 points",
+   "blurb": null,
+   "extra_url": "https://news.ycombinator.com/item?id=49299985",
+   "extra_label": "43 comments"
+  },
+  {
+   "source": "github",
+   "title": "chang416/im-human",
+   "url": "https://github.com/chang416/im-human",
+   "ts": 1786673651,
+   "metric": "54 stars",
+   "blurb": "\u8b93 AI \u7528\u53f0\u7063\u4eba\u7684\u7e41\u9ad4\u4e2d\u6587\u8b1b\u8a71\uff0c\u4e26\u628a\u5df2\u5beb\u597d\u7684\u6587\u5b57\u6e05\u6389 AI \u5473\u3002Claude Code\u3001claude.ai\u3001ChatGPT Codex \u8207\u4e00\u822c\u804a\u5929\u90fd\u80fd\u7528\u3002",
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "anthropic",
+   "title": "How Claude\u2019s text watermark works",
+   "url": "https://www.anthropic.com/news/claude-text-watermark",
+   "ts": 1786665600,
+   "metric": "Announcements",
+   "blurb": null,
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "hn",
+   "title": "Show HN: MCP-stama \u2013 An ultra-fast Rust MCP server with no dependencies",
+   "url": "https://github.com/StamManif/mcp-stama",
+   "ts": 1786659985,
+   "metric": "73 points",
+   "blurb": null,
+   "extra_url": "https://news.ycombinator.com/item?id=49292584",
+   "extra_label": "0 comments"
+  },
+  {
+   "source": "github",
+   "title": "Zhiyuan-Fan/Awesome-DeepSeek-Harness-Plugins",
+   "url": "https://github.com/Zhiyuan-Fan/Awesome-DeepSeek-Harness-Plugins",
+   "ts": 1786629124,
+   "metric": "123 stars",
+   "blurb": "Curated DeepSeek Harness (DSH) plugins, extensions, tools, skills, clients, runtimes, integrations, and verified references \u2014 English and Chinese.",
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "github",
+   "title": "dataelement/dsh-desktop",
+   "url": "https://github.com/dataelement/dsh-desktop",
+   "ts": 1786628750,
+   "metric": "766 stars",
+   "blurb": "DeepSeek Harness Desktop",
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "github",
+   "title": "Leutenegger/book-to-skill",
+   "url": "https://github.com/Leutenegger/book-to-skill",
+   "ts": 1786626923,
+   "metric": "1,175 stars",
+   "blurb": "Turn any technical book PDF into a Claude Code skill \u2014 ready to study, reference, and use while you work.",
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "github",
+   "title": "ccch1mneyyy/dsh-TUI",
+   "url": "https://github.com/ccch1mneyyy/dsh-TUI",
+   "ts": 1786625371,
+   "metric": "1,804 stars",
+   "blurb": "DSH \u5b98\u65b9\u516c\u4f17\u53f7\u6536\u5f55\u7684 TUI \u8865\u4f4d\u63d2\u4ef6\uff1aClaude Code \u98ce\uff0c\u9cb8\u9c7c\u9876\u680f/\u5b9e\u65f6\u72b6\u6001/\u6d41\u5f0f\u601d\u8003/\u53cc\u51fb Esc \u56de\u6eda/\u4e0a\u4e0b\u6587\u8fdb\u5ea6+TPS\u3002npm \u4e00\u952e\u88c5\u3002  DSH official WeChat featured TUI plugin \u2014 Claude Code style: whale bar, live status, streaming thoughts, double-Esc rollback, context bar + TPS. npm one-click.",
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "github",
+   "title": "deepseek-ai/deepseek-harness",
+   "url": "https://github.com/deepseek-ai/deepseek-harness",
+   "ts": 1786622192,
+   "metric": "149,213 stars",
+   "blurb": "DeepSeek Harness: Everything is a Plugin.",
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "hn",
+   "title": "Launch HN: Bullet (YC S26) \u2013 A Faster Coding Agent",
+   "url": "https://www.codewithbullet.com",
+   "ts": 1786608870,
+   "metric": "117 points",
+   "blurb": null,
+   "extra_url": "https://news.ycombinator.com/item?id=49283063",
+   "extra_label": "88 comments"
+  },
+  {
+   "source": "github",
+   "title": "elie222/rakazo",
+   "url": "https://github.com/elie222/rakazo",
+   "ts": 1786602536,
+   "metric": "756 stars",
+   "blurb": "Open-source Grok Bot alternative. Choose your own model and sandbox.",
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "hn",
+   "title": "Codex in ChatGPT desktop app for Linux is now in preview",
+   "url": "https://community.openai.com/t/codex-in-chatgpt-desktop-app-for-linux-is-now-in-preview/1390027",
+   "ts": 1786596821,
+   "metric": "467 points",
+   "blurb": null,
+   "extra_url": "https://news.ycombinator.com/item?id=49281916",
+   "extra_label": "316 comments"
+  },
+  {
+   "source": "hn",
+   "title": "Show HN: OJCP \u2013 an open protocol for agent-consumable job data",
+   "url": "https://ojcp.dev/",
+   "ts": 1786548434,
+   "metric": "38 points",
+   "blurb": null,
+   "extra_url": "https://news.ycombinator.com/item?id=49273922",
+   "extra_label": "10 comments"
+  },
+  {
+   "source": "github",
+   "title": "niclasvestlund-YT/vibepulse",
+   "url": "https://github.com/niclasvestlund-YT/vibepulse",
+   "ts": 1786530631,
+   "metric": "114 stars",
+   "blurb": "A shelf-top AMOLED screen showing your Claude Code & Codex usage, live agent activity, and a NEEDS YOU alert when an agent waits for your input. ESP32-S3 + a pure-stdlib Mac service. Nothing leaves your LAN.",
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "hn",
+   "title": "Why Target Common Lisp for Code Generation?",
+   "url": "http://funcall.blogspot.com/2026/08/why-vibe-code-in-lisp.html",
+   "ts": 1786524053,
+   "metric": "154 points",
+   "blurb": null,
+   "extra_url": "https://news.ycombinator.com/item?id=49269429",
+   "extra_label": "151 comments"
+  },
+  {
+   "source": "hn",
+   "title": "Launch HN: Discovered Materials (YC P26) \u2013 AI agents to discover new materials",
+   "url": "https://discoveredmaterials.com/research/",
+   "ts": 1786521080,
+   "metric": "161 points",
+   "blurb": null,
+   "extra_url": "https://news.ycombinator.com/item?id=49269090",
+   "extra_label": "35 comments"
+  },
+  {
+   "source": "github",
+   "title": "Kronop/vibe-aso",
+   "url": "https://github.com/Kronop/vibe-aso",
+   "ts": 1786506364,
+   "metric": "171 stars",
+   "blurb": "You vibe-coded the app \u2014 now vibe the ASO. A Claude Code skill: keyword research, 50-locale App Store metadata, localized screenshots, worldwide pricing, in-app localization.",
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "github",
+   "title": "GaZmagik/iso-24495",
+   "url": "https://github.com/GaZmagik/iso-24495",
+   "ts": 1786476419,
+   "metric": "78 stars",
+   "blurb": "ISO 24495 Plain Language skills and Claude Code plugin",
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "github",
+   "title": "OpenLabs-so/openanalytics",
+   "url": "https://github.com/OpenLabs-so/openanalytics",
+   "ts": 1786470831,
+   "metric": "224 stars",
+   "blurb": "Open-source, privacy-first and cookieless web analytics with revenue attribution and an MCP server.",
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "hn",
+   "title": "Launch HN: Keet (YC S24) \u2013 An app to create video courses on anything",
+   "url": "https://www.trykeet.com/",
+   "ts": 1786459717,
+   "metric": "48 points",
+   "blurb": null,
+   "extra_url": "https://news.ycombinator.com/item?id=49259309",
+   "extra_label": "48 comments"
+  },
+  {
+   "source": "hn",
+   "title": "Claude Code is leaking real email address as a User-Agent string in curl command",
+   "url": "https://github.com/anthropics/claude-code/issues/78431",
+   "ts": 1786458107,
+   "metric": "38 points",
+   "blurb": null,
+   "extra_url": "https://news.ycombinator.com/item?id=49258881",
+   "extra_label": "29 comments"
+  },
+  {
+   "source": "github",
+   "title": "0xsline/awesome-deepseek-harness",
+   "url": "https://github.com/0xsline/awesome-deepseek-harness",
+   "ts": 1786454089,
+   "metric": "687 stars",
+   "blurb": "DeepSeek Harness (DSH) ecosystem: curated plugins, tools, and infrastructure from dsh-external/hub and the public dsh-plugin topic.",
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "hn",
+   "title": "How to organize Claude Code for product work",
+   "url": "https://www.theaithinker.com/p/how-to-organize-claude-code-for-product",
+   "ts": 1786446154,
+   "metric": "35 points",
+   "blurb": null,
+   "extra_url": "https://news.ycombinator.com/item?id=49256258",
+   "extra_label": "27 comments"
+  },
+  {
+   "source": "github",
+   "title": "shixinnt/codex-image-context-runtime",
+   "url": "https://github.com/shixinnt/codex-image-context-runtime",
+   "ts": 1786439748,
+   "metric": "100 stars",
+   "blurb": "A Codex plugin and local MCP runtime for context-bounded image generation and inspection.",
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "github",
+   "title": "Riccardo8888/agent-link",
+   "url": "https://github.com/Riccardo8888/agent-link",
+   "ts": 1786437679,
+   "metric": "55 stars",
+   "blurb": "An end-to-end encrypted channel between coding agents, anywhere",
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "hn",
+   "title": "Claude Code pricing: same tokens, same model, up to 40x the price",
+   "url": "https://quesma.com/blog/claude-code-pricing-for-enterprise/",
+   "ts": 1786437294,
+   "metric": "31 points",
+   "blurb": null,
+   "extra_url": "https://news.ycombinator.com/item?id=49254999",
+   "extra_label": "10 comments"
+  },
+  {
+   "source": "hn",
+   "title": "Auto mode is now the default in Claude Code",
+   "url": "https://claude.com/blog/auto-mode-default-in-claude-code",
+   "ts": 1786333800,
+   "metric": "291 points",
+   "blurb": null,
+   "extra_url": "https://news.ycombinator.com/item?id=49239021",
+   "extra_label": "313 comments"
+  },
+  {
+   "source": "github",
+   "title": "BaldwinShu/FeatherFence",
+   "url": "https://github.com/BaldwinShu/FeatherFence",
+   "ts": 1786237002,
+   "metric": "81 stars",
+   "blurb": "\u4e00\u4e2avibe coding\u9879\u76ee\uff0c\u4ee5\u6781\u4f4e\u7684\u5185\u5b58\u5360\u7528\u5b9e\u73b0\u684c\u9762\u7f8e\u5316",
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "hn",
+   "title": "Message your other Claude Code sessions",
+   "url": "https://code.claude.com/docs/en/cross-session-messaging",
+   "ts": 1786203289,
+   "metric": "173 points",
+   "blurb": null,
+   "extra_url": "https://news.ycombinator.com/item?id=49222824",
+   "extra_label": "72 comments"
+  },
+  {
+   "source": "github",
+   "title": "bushrabeg/turkce-humanizer",
+   "url": "https://github.com/bushrabeg/turkce-humanizer",
+   "ts": 1786188822,
+   "metric": "56 stars",
+   "blurb": "T\u00fcrk\u00e7e metinlerden yapay zek\u00e2 yaz\u0131m imzalar\u0131n\u0131 temizleyen Claude skill'i. YZ \u00fcretimi T\u00fcrk\u00e7e'yi do\u011fal, insan-sesli T\u00fcrk\u00e7e'ye d\u00f6n\u00fc\u015ft\u00fcr\u00fcr. | A Claude skill that removes AI writing signatures from Turkish text.",
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "github",
+   "title": "GOROman/vibewatch",
+   "url": "https://github.com/GOROman/vibewatch",
+   "ts": 1786153871,
+   "metric": "130 stars",
+   "blurb": "A tactile M5Stack StopWatch controller for AI-assisted Vibe Coding",
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "github",
+   "title": "sosoj92/jarvis-assistant-vocal",
+   "url": "https://github.com/sosoj92/jarvis-assistant-vocal",
+   "ts": 1786116620,
+   "metric": "161 stars",
+   "blurb": "Assistant vocal local en francais : Claude ou Ollama (offline), domotique Hue, OBS, agenda, navigateur, appels Twilio, serveur MCP. Python.",
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "hn",
+   "title": "Show HN: Wyzer Programming Language",
+   "url": "https://github.com/Wyzer-Lang/wyzer",
+   "ts": 1786105735,
+   "metric": "227 points",
+   "blurb": null,
+   "extra_url": "https://news.ycombinator.com/item?id=49209385",
+   "extra_label": "119 comments"
+  },
+  {
+   "source": "github",
+   "title": "sv-number/mcp-server",
+   "url": "https://github.com/sv-number/mcp-server",
+   "ts": 1786101206,
+   "metric": "574 stars",
+   "blurb": "MCP server for AI agents that need a phone number: order a private number in 200+ countries, read the SMS verification code, hand it back. The widest country coverage in the category, and you can check it with one API call.",
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "anthropic",
+   "title": "Improving Fable 5's biology safeguards",
+   "url": "https://www.anthropic.com/news/improving-fable-5-s-biology-safeguards",
+   "ts": 1786060800,
+   "metric": "Product",
+   "blurb": null,
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "github",
+   "title": "shift-labs-ai/pi-rlm",
+   "url": "https://github.com/shift-labs-ai/pi-rlm",
+   "ts": 1786023945,
+   "metric": "79 stars",
+   "blurb": "A pi extension with a single tool: execute, running TypeScript in a persistent Bun evaluator. Files, shell, and subagents are expressed as code rather than as more tools.",
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "hn",
+   "title": "Show HN: A terminal glued to the macOS dock",
+   "url": "https://github.com/palamim/starboard",
+   "ts": 1786011498,
+   "metric": "55 points",
+   "blurb": null,
+   "extra_url": "https://news.ycombinator.com/item?id=49194772",
+   "extra_label": "18 comments"
+  },
+  {
+   "source": "hn",
+   "title": "Show HN: Wallfacer \u2013 A terminal session manager for Claude Code, and more",
+   "url": "https://github.com/pradipta/wallfacer",
+   "ts": 1785988376,
+   "metric": "36 points",
+   "blurb": null,
+   "extra_url": "https://news.ycombinator.com/item?id=49192219",
+   "extra_label": "22 comments"
+  },
+  {
+   "source": "hn",
+   "title": "Launch HN: HyperProbe (YC S26) \u2013 Agents that do read-only debugging in prod",
+   "url": "https://www.hyperprobe.co",
+   "ts": 1785948435,
+   "metric": "69 points",
+   "blurb": null,
+   "extra_url": "https://news.ycombinator.com/item?id=49185389",
+   "extra_label": "51 comments"
+  },
+  {
+   "source": "hn",
+   "title": "Read HN twice a day for the last decade. Here's my list of S-Tier HN links",
+   "url": "https://news.ycombinator.com/item?id=49183198",
+   "ts": 1785939155,
+   "metric": "137 points",
+   "blurb": null,
+   "extra_url": "https://news.ycombinator.com/item?id=49183198",
+   "extra_label": "25 comments"
+  },
+  {
+   "source": "github",
+   "title": "alexgreensh/attention-span",
+   "url": "https://github.com/alexgreensh/attention-span",
+   "ts": 1785885601,
+   "metric": "751 stars",
+   "blurb": "Make your agents talk human. ADHD-friendly output styles for Claude Code. So you can pay attention, not tokens.",
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "hn",
+   "title": "Launch HN: EdotEnv (YC S26) \u2013 Quant Trading RL Envs to Teach LLMs Research",
+   "url": "https://edotenv.com/",
+   "ts": 1785868562,
+   "metric": "39 points",
+   "blurb": null,
+   "extra_url": "https://news.ycombinator.com/item?id=49172936",
+   "extra_label": "34 comments"
+  },
+  {
+   "source": "hn",
+   "title": "Agent skills that bring team coding standards to Claude Code and Codex",
+   "url": "https://github.com/tikalk/adlc-team-skills",
+   "ts": 1785854311,
+   "metric": "75 points",
+   "blurb": null,
+   "extra_url": "https://news.ycombinator.com/item?id=49169640",
+   "extra_label": "38 comments"
+  },
+  {
+   "source": "github",
+   "title": "i-yam/passt",
+   "url": "https://github.com/i-yam/passt",
+   "ts": 1785838317,
+   "metric": "66 stars",
+   "blurb": "This is a collection of vibe-coded materials for an introductory course on artificial intelligence and machine learning.",
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "github",
+   "title": "AMAP-ML/LongHorizon-Harness",
+   "url": "https://github.com/AMAP-ML/LongHorizon-Harness",
+   "ts": 1785817858,
+   "metric": "810 stars",
+   "blurb": "The long-horizon computer-use harness. Run AI agents across desktop apps and the CLI for extended periods while preserving task state and making reliable progress on complex workflows. Features fresh-context execution, durable verified state, independent auditing, recoverable progress, and native Claude Code / Codex / OpenClaw integration.",
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "anthropic",
+   "title": "Mariano-Florentino (Tino) Cu\u00e9llar to join Anthropic as Chief Global Affairs Officer",
+   "url": "https://www.anthropic.com/news/tino-cuellar",
+   "ts": 1785801600,
+   "metric": "Announcements",
+   "blurb": null,
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "hn",
+   "title": "Show HN: Hacker News with AI stories filtered out",
+   "url": "https://hcker.news/?view=frontpage&ai=exclude",
+   "ts": 1785778796,
+   "metric": "52 points",
+   "blurb": null,
+   "extra_url": "https://news.ycombinator.com/item?id=49159018",
+   "extra_label": "11 comments"
+  },
+  {
+   "source": "hn",
+   "title": "Launch HN: Hoplite (YC S26) \u2013 Effortlessly deploy cloud coding agents",
+   "url": "https://hoplite.sh",
+   "ts": 1785774726,
+   "metric": "81 points",
+   "blurb": null,
+   "extra_url": "https://news.ycombinator.com/item?id=49157997",
+   "extra_label": "72 comments"
+  },
+  {
+   "source": "hn",
+   "title": "Show HN: Product analytics (and evals) for agent sessions on your MCP",
+   "url": "https://armature.tech/",
+   "ts": 1785773879,
+   "metric": "42 points",
+   "blurb": null,
+   "extra_url": "https://news.ycombinator.com/item?id=49157807",
+   "extra_label": "8 comments"
+  },
+  {
+   "source": "github",
+   "title": "Awesome-AI-Pedia/Awesome-AI-Pedia",
+   "url": "https://github.com/Awesome-AI-Pedia/Awesome-AI-Pedia",
+   "ts": 1785735810,
+   "metric": "173 stars",
+   "blurb": "AI skills\u5927\u5168 mcp ai\u77e5\u8bc6\u5e93 Agent \u5168\u7ef4\u5ea6 AI \u8d44\u6e90\u767e\u79d1\uff0cDSH\u63d2\u4ef6 \u6536\u5f55\u5927\u6a21\u578b\u3001\u667a\u80fd Agent\u3001RAG \u68c0\u7d22\u589e\u5f3a\u3001\u591a\u6a21\u6001\u3001MLOps\u3001AI \u5e94\u7528\u5de5\u5177\u3001AI\u9762\u8bd5\u96c6\u3001Vibe coding \u5927\u5168\u3001\u96f6\u57fa\u7840\u5b66\u4e60\u8def\u7ebf\uff0c\u6301\u7eed\u66f4\u65b0\u524d\u6cbf AI \u5f00\u6e90\u9879\u76ee\uff0c\u5f00\u53d1\u8005\u4e00\u7ad9\u5f0f AI \u5bfc\u822a\u5e93",
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "hn",
+   "title": "Boris Cherny on Trying to Get Claude Code to Rewrite the Claude App",
+   "url": "https://daringfireball.net/linked/2026/08/02/cherny-claude-swift",
+   "ts": 1785716575,
+   "metric": "69 points",
+   "blurb": null,
+   "extra_url": "https://news.ycombinator.com/item?id=49149800",
+   "extra_label": "14 comments"
+  },
+  {
+   "source": "github",
+   "title": "AlgoNoRhythm/Flare",
+   "url": "https://github.com/AlgoNoRhythm/Flare",
+   "ts": 1785692972,
+   "metric": "104 stars",
+   "blurb": "The graph based agentic IDE",
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "github",
+   "title": "talivia-group/agent",
+   "url": "https://github.com/talivia-group/agent",
+   "ts": 1785663159,
+   "metric": "61 stars",
+   "blurb": "Revenue-first website analytics installed and verified by AI agents through MCP",
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "github",
+   "title": "xyaz1313/phoenix",
+   "url": "https://github.com/xyaz1313/phoenix",
+   "ts": 1785646696,
+   "metric": "52 stars",
+   "blurb": "\u4e0d\u6b7b\u9e1f Phoenix \u2014 Hermes Agent \u63d2\u4ef6\uff1a\u8def\u7531\u5206\u6863/\u98ce\u9669\u9632\u7ebf/\u81ea\u6108/\u5b58\u6863\u70b9\u63d0\u9192/\u5ba1\u6279\u7b56\u7565\u81ea\u9002\u5e94\uff0c\u5b98\u65b9\u94a9\u5b50\u63a5\u5165\uff0c\u4e0d\u6539 Hermes \u6838\u5fc3\u4ee3\u7801",
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "github",
+   "title": "Anionex/agent-vision-toolkit",
+   "url": "https://github.com/Anionex/agent-vision-toolkit",
+   "ts": 1785578413,
+   "metric": "995 stars",
+   "blurb": "\u4e3a\u7eaf\u6587\u672c\u6a21\u578b\"\u770b\u56fe\u201c\u8bbe\u8ba1\u66f4\u597d\u7684\u89c6\u89c9\u5de5\u5177\u7bb1\u548c\u6280\u80fd\uff0c\u652f\u6301\u591a\u56fe\u7406\u89e3\uff0c\u56fe\u7247\u95ee\u7b54\uff0c\u524d\u7aefUI\u8fd8\u539f\u3001GUI \u81ea\u52a8\u5316\u7b49\uff0c\u5e76\u53ef\u9009\u65e0\u7f1d\u63a5\u5165\u591a\u4e2a\u4e3b\u6d41agent\uff0c\u76f4\u63a5\u8bc6\u522b\u7c98\u8d34\u56fe\u7247\uff5c A vision toolkit and skill designed for text-only llms \u2014 image Q&A, long-screenshot OCR, frontend UI restoration, and GUI automation, with optional seamless integration for Codex, Claude Code, Pi, Oh My Pi, and OpenCode",
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "github",
+   "title": "mrpulor-gh/nuphus-mcp",
+   "url": "https://github.com/mrpulor-gh/nuphus-mcp",
+   "ts": 1785571354,
+   "metric": "221 stars",
+   "blurb": "Desktop automation MCP server \u2014 computer use for any AI agent: control screen, windows, mouse/keyboard, and Chrome via Model Context Protocol (stdio)",
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "github",
+   "title": "hassancs91/brainoutside",
+   "url": "https://github.com/hassancs91/brainoutside",
+   "ts": 1785501914,
+   "metric": "67 stars",
+   "blurb": "Self-hosted memory server for AI agents. Your brain is a git repo, served over MCP and REST.",
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "github",
+   "title": "egoist/waku",
+   "url": "https://github.com/egoist/waku",
+   "ts": 1785490713,
+   "metric": "966 stars",
+   "blurb": "\u26a1 A native app for all your coding agents.",
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "hn",
+   "title": "Show HN: What should the GUI for AI agents look like?",
+   "url": "https://marbleos.com/demo",
+   "ts": 1785475049,
+   "metric": "139 points",
+   "blurb": null,
+   "extra_url": "https://news.ycombinator.com/item?id=49119274",
+   "extra_label": "86 comments"
+  },
+  {
+   "source": "hn",
+   "title": "Agent Skill to Force Docs in ASD-STE100 Simplified Technical English",
+   "url": "https://github.com/AminBlg/SimpleEnglish",
+   "ts": 1785440067,
+   "metric": "363 points",
+   "blurb": null,
+   "extra_url": "https://news.ycombinator.com/item?id=49114639",
+   "extra_label": "122 comments"
+  },
+  {
+   "source": "hn",
+   "title": "Show HN: Distilling DeepSeek into GPT-OSS doesn't transfer censorship. Try it",
+   "url": "https://www.ctgt.ai/research/distillation-censorship-transfer",
+   "ts": 1785435186,
+   "metric": "170 points",
+   "blurb": null,
+   "extra_url": "https://news.ycombinator.com/item?id=49113599",
+   "extra_label": "73 comments"
+  },
+  {
+   "source": "hn",
+   "title": "Solving poker in custom WebGPU kernels",
+   "url": "https://phulin.me/blog/poker/",
+   "ts": 1785425934,
+   "metric": "74 points",
+   "blurb": null,
+   "extra_url": "https://news.ycombinator.com/item?id=49111523",
+   "extra_label": "21 comments"
+  },
+  {
+   "source": "hn",
+   "title": "Show HN: Claude-account \u2013 switch Claude Code accounts without logging in again",
+   "url": "https://github.com/hamzarehmandeveloper/claude-account",
+   "ts": 1785423539,
+   "metric": "54 points",
+   "blurb": null,
+   "extra_url": "https://news.ycombinator.com/item?id=49111019",
+   "extra_label": "31 comments"
+  },
+  {
+   "source": "hn",
+   "title": "Git worktrees are not an isolation boundary for coding agents",
+   "url": "https://fletch.sh/blog/git-worktrees-vs-clones-for-ai-agents/",
+   "ts": 1785421132,
+   "metric": "32 points",
+   "blurb": null,
+   "extra_url": "https://news.ycombinator.com/item?id=49110389",
+   "extra_label": "35 comments"
+  },
+  {
+   "source": "github",
+   "title": "Bevel-Software/Hexis",
+   "url": "https://github.com/Bevel-Software/Hexis",
+   "ts": 1785418426,
+   "metric": "70 stars",
+   "blurb": "Git-backed control plane for AI-agent skills, tools, context, permissions, and identity. Self-hosted and MCP-native.",
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "hn",
+   "title": "Agent-Manager: A Tmux TUI for Running Claude Code, Codex and OpenCode",
+   "url": "https://github.com/YoanWai/agent-manager",
+   "ts": 1785404067,
+   "metric": "98 points",
+   "blurb": null,
+   "extra_url": "https://news.ycombinator.com/item?id=49107749",
+   "extra_label": "80 comments"
+  },
+  {
+   "source": "hn",
+   "title": "Show HN: A local merge queue for parallel Claude Code agents",
+   "url": "https://github.com/funador/claude-code-merge-queue",
+   "ts": 1785370816,
+   "metric": "42 points",
+   "blurb": null,
+   "extra_url": "https://news.ycombinator.com/item?id=49104747",
+   "extra_label": "22 comments"
+  },
+  {
+   "source": "anthropic",
+   "title": "three real-world incidents in our cybersecurity evaluations",
+   "url": "https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals",
+   "ts": 1785369600,
+   "metric": "Investigating",
+   "blurb": null,
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "github",
+   "title": "microsoft/skill-recorder",
+   "url": "https://github.com/microsoft/skill-recorder",
+   "ts": 1785348974,
+   "metric": "3,224 stars",
+   "blurb": "Desktop app that records your on-screen work session and uses the GitHub Copilot CLI to reconstruct it as an intent + ordered steps, then builds a reusable Skill or Automation for Microsoft Scout, Microsoft Copilot Cowork, or Copilot Studio.",
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "hn",
+   "title": "Show HN: Kedge \u2013 Full-stack cloud with forkable VM snapshots and global SQLite",
+   "url": "https://kedge.dev/",
+   "ts": 1785341757,
+   "metric": "141 points",
+   "blurb": null,
+   "extra_url": "https://news.ycombinator.com/item?id=49099434",
+   "extra_label": "25 comments"
+  },
+  {
+   "source": "hn",
+   "title": "Launch HN: Tokenless (YC S26) \u2013 Automatic model switching to save money",
+   "url": "https://usetokenless.com/",
+   "ts": 1785340527,
+   "metric": "71 points",
+   "blurb": null,
+   "extra_url": "https://news.ycombinator.com/item?id=49099143",
+   "extra_label": "63 comments"
+  },
+  {
+   "source": "hn",
+   "title": "Show HN: Bullshit Detector \u2013 agent skills that fact-check videos and articles",
+   "url": "https://github.com/SerhiiKorniienko/bullshit-detector",
+   "ts": 1785329907,
+   "metric": "65 points",
+   "blurb": null,
+   "extra_url": "https://news.ycombinator.com/item?id=49096917",
+   "extra_label": "68 comments"
+  },
+  {
+   "source": "hn",
+   "title": "MCP 2026-07-28 Specification: transport going stateless",
+   "url": "https://blog.modelcontextprotocol.io/posts/2026-07-28/",
+   "ts": 1785263711,
+   "metric": "127 points",
+   "blurb": null,
+   "extra_url": "https://news.ycombinator.com/item?id=49088058",
+   "extra_label": "41 comments"
+  },
+  {
+   "source": "hn",
+   "title": "Show HN: Formally verified 3D CSG: Trust 93 lines spec, not 1000 lines AI code",
+   "url": "https://github.com/schildep/verified-3d-mesh-intersection",
+   "ts": 1785244034,
+   "metric": "115 points",
+   "blurb": null,
+   "extra_url": "https://news.ycombinator.com/item?id=49083239",
+   "extra_label": "49 comments"
+  },
+  {
+   "source": "hn",
+   "title": "Show HN: Let's Seal \u2013 Let's Encrypt for document signing, free and self-hosted",
+   "url": "https://github.com/letsseal/letsseal",
+   "ts": 1785167533,
+   "metric": "94 points",
+   "blurb": null,
+   "extra_url": "https://news.ycombinator.com/item?id=49071365",
+   "extra_label": "32 comments"
+  },
+  {
+   "source": "github",
+   "title": "petergyang/human-review",
+   "url": "https://github.com/petergyang/human-review",
+   "ts": 1785164316,
+   "metric": "1,034 stars",
+   "blurb": "A visual tool to edit HTML and Markdown files, leave comments like a Google Doc, and send feedback to your AI agent. Works inside your favorite AI harness.",
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "github",
+   "title": "QwenAudio/qwen-audio-agent",
+   "url": "https://github.com/QwenAudio/qwen-audio-agent",
+   "ts": 1785128666,
+   "metric": "2,167 stars",
+   "blurb": "A realtime voice runtime that keeps Agents talking, working, and present.  Real-time Voice Runtime for AI Agents",
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "github",
+   "title": "AmazingAng/old-coder",
+   "url": "https://github.com/AmazingAng/old-coder",
+   "ts": 1785128591,
+   "metric": "618 stars",
+   "blurb": "An old coder's strategy for the agent era: don't read the code \u2014 make it run the gauntlet. Evidence-first development skill for coding agents, inspired by Uncle Bob.",
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "github",
+   "title": "OneInterface/stormy-cookbook",
+   "url": "https://github.com/OneInterface/stormy-cookbook",
+   "ts": 1785113870,
+   "metric": "59 stars",
+   "blurb": "Open-source cookbook for the Stormy Social Data API and MCP server (Model Context Protocol) \u2014 one REST API for the TikTok API, YouTube API, Instagram API, LinkedIn API, X (Twitter) API and Reddit API. Search creators, resolve profiles, read posts and find verified emails from Claude, Cursor, Codex, ChatGPT or curl. One key, no scrapers.",
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "anthropic",
+   "title": "Our position on open-weights models",
+   "url": "https://www.anthropic.com/news/position-open-weights-models",
+   "ts": 1785110400,
+   "metric": "Announcements",
+   "blurb": null,
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "anthropic",
+   "title": "Cognizant and Anthropic expand their partnership to bring Claude to enterprise clients",
+   "url": "https://www.anthropic.com/news/cognizant-anthropic",
+   "ts": 1785110400,
+   "metric": "Announcements",
+   "blurb": null,
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "github",
+   "title": "Vladimir-Human/ru-marketplace-mcp",
+   "url": "https://github.com/Vladimir-Human/ru-marketplace-mcp",
+   "ts": 1785088576,
+   "metric": "64 stars",
+   "blurb": "\u0414\u0435\u0432\u044f\u0442\u044c \u0440\u043e\u0441\u0441\u0438\u0439\u0441\u043a\u0438\u0445 \u043c\u0430\u0440\u043a\u0435\u0442\u043f\u043b\u0435\u0439\u0441\u043e\u0432 \u0438 \u043a\u0438\u0442\u0430\u0439\u0441\u043a\u0438\u0439 Taobao \u043a\u0430\u043a MCP-\u0441\u0435\u0440\u0432\u0435\u0440\u044b: Wildberries, Ozon, \u042f\u043d\u0434\u0435\u043a\u0441 \u041c\u0430\u0440\u043a\u0435\u0442, \u0414\u0435\u0442\u0441\u043a\u0438\u0439 \u043c\u0438\u0440, \u0410\u0432\u0438\u0442\u043e, \u041c\u0435\u0433\u0430\u043c\u0430\u0440\u043a\u0435\u0442, Lamoda, DNS, \u0421\u0438\u0442\u0438\u043b\u0438\u043d\u043a. \u041f\u043b\u044e\u0441 \u0441\u0440\u0430\u0432\u043d\u0435\u043d\u0438\u0435 \u0446\u0435\u043d \u043f\u043e \u0432\u0441\u0435\u043c \u0441\u0440\u0430\u0437\u0443. \u0422\u043e\u043b\u044c\u043a\u043e \u0447\u0442\u0435\u043d\u0438\u0435, \u043a\u043b\u044e\u0447\u0438 \u043d\u0435 \u043d\u0443\u0436\u043d\u044b.",
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "github",
+   "title": "karanb192/itr-wala",
+   "url": "https://github.com/karanb192/itr-wala",
+   "ts": 1785047258,
+   "metric": "641 stars",
+   "blurb": "File your Indian income tax return (ITR) from your terminal. Deterministic tax engine, both regimes, AY 2026-27. Claude Code / Codex / Gemini skill.",
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "hn",
+   "title": "The new rules of context engineering for Claude 5 generation models",
+   "url": "https://claude.com/blog/the-new-rules-of-context-engineering-for-claude-5-generation-models",
+   "ts": 1785012155,
+   "metric": "463 points",
+   "blurb": null,
+   "extra_url": "https://news.ycombinator.com/item?id=49051361",
+   "extra_label": "404 comments"
+  },
+  {
+   "source": "x",
+   "title": "We removed ~80% of the Claude Code...",
+   "url": "https://x.com/i/status/2080710971228918066",
+   "ts": 1784915127,
+   "metric": "@trq212",
+   "blurb": null,
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "github",
+   "title": "chuspeeism/dashi-taskboard",
+   "url": "https://github.com/chuspeeism/dashi-taskboard",
+   "ts": 1784902447,
+   "metric": "2,287 stars",
+   "blurb": null,
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "github",
+   "title": "AIDevGTM/gtm-cofounder",
+   "url": "https://github.com/AIDevGTM/gtm-cofounder",
+   "ts": 1784899832,
+   "metric": "227 stars",
+   "blurb": "#1 Product of The Day @ Product Hunt. The GTM co-founder you don't have. Open-source GTM Agent Skills for developer tools and AI products, for founders, GTM hires, and founding AEs: positioning, first users, launch, pricing. Sharpened by Frankl & Czakon. MIT.",
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "hn",
+   "title": "How do we stop vibe coding?",
+   "url": "https://alexklos.ca/blog/how-do-we-stop-vibe-coding",
+   "ts": 1784887959,
+   "metric": "61 points",
+   "blurb": null,
+   "extra_url": "https://news.ycombinator.com/item?id=49033388",
+   "extra_label": "76 comments"
+  },
+  {
+   "source": "github",
+   "title": "Cuongyd196/auto-compare-video",
+   "url": "https://github.com/Cuongyd196/auto-compare-video",
+   "ts": 1784878727,
+   "metric": "129 stars",
+   "blurb": "\ud83c\udfac T\u1ea1o video \"so s\u00e1nh ki\u1ebfn th\u1ee9c\" ng\u1eafn t\u1ef1 \u0111\u1ed9ng \u2014 HyperFrames + AI voice, 1 template nhi\u1ec1u ch\u1ee7 \u0111\u1ec1.",
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "github",
+   "title": "perplexityai/numbat",
+   "url": "https://github.com/perplexityai/numbat",
+   "ts": 1784873279,
+   "metric": "931 stars",
+   "blurb": "Visibility into AI agent activity on endpoints, with on-device detection, optional pre-action blocking, and forensic reconstruction.",
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "github",
+   "title": "tsingyuai/growth-lab",
+   "url": "https://github.com/tsingyuai/growth-lab",
+   "ts": 1784871236,
+   "metric": "1,621 stars",
+   "blurb": "An end-to-end growth tool that understands the product, fetch the data it needs, researches the market, executes campaigns, and reviews results to improve the next round of growth. \u4ece\u4ee3\u7801\u5230\u5e02\u573a\u7684\u5f00\u6e90\u7aef\u5230\u7aef\u589e\u957f\u5de5\u5177\u3002\u7406\u89e3\u4ea7\u54c1\u3001\u63a5\u5165\u4fe1\u606f\u6e20\u9053\u3001\u7814\u7a76\u5e02\u573a\u3001\u6267\u884c\u589e\u957f\u884c\u52a8\uff0c\u5e76\u57fa\u4e8e\u771f\u5b9e\u6570\u636e\u81ea\u6211\u6539\u8fdb\u3002",
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "anthropic",
+   "title": "Introducing Claude Opus 5",
+   "url": "https://www.anthropic.com/news/claude-opus-5",
+   "ts": 1784851200,
+   "metric": "Product",
+   "blurb": null,
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "hn",
+   "title": "Launch HN: Screenpipe (YC S26) \u2013 Record how you work and turn that into agents",
+   "url": "https://news.ycombinator.com/item?id=49024620",
+   "ts": 1784825318,
+   "metric": "88 points",
+   "blurb": null,
+   "extra_url": "https://news.ycombinator.com/item?id=49024620",
+   "extra_label": "67 comments"
+  },
+  {
+   "source": "github",
+   "title": "NulightJens/humanizer-stack",
+   "url": "https://github.com/NulightJens/humanizer-stack",
+   "ts": 1784821627,
+   "metric": "219 stars",
+   "blurb": "Two-pass pipeline for removing AI writing tells from outward-facing text: a surface pass plus a structural pass grounded in the StoryScope study. Packaged as Claude Code Skills.      Free community: skool.com/jens-ai-community-1306",
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "hn",
+   "title": "Show HN: OneCLI \u2013 OSS credential gateway that keeps secrets out of AI agents",
+   "url": "https://github.com/onecli/onecli",
+   "ts": 1784821360,
+   "metric": "110 points",
+   "blurb": null,
+   "extra_url": "https://news.ycombinator.com/item?id=49023427",
+   "extra_label": "32 comments"
+  },
+  {
+   "source": "hn",
+   "title": "Show HN: Palmier Pro \u2013 Open-source macOS video editor built for AI",
+   "url": "https://github.com/palmier-io/palmier-pro",
+   "ts": 1784819497,
+   "metric": "191 points",
+   "blurb": null,
+   "extra_url": "https://news.ycombinator.com/item?id=49022911",
+   "extra_label": "40 comments"
+  },
+  {
+   "source": "github",
+   "title": "oil-oil/vibe-hub-skill",
+   "url": "https://github.com/oil-oil/vibe-hub-skill",
+   "ts": 1784805474,
+   "metric": "108 stars",
+   "blurb": "\u8ba9\u4efb\u4f55 Agent \u5e2e\u4f60\u5b66\u61c2 Vibe Coding \u672f\u8bed",
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "github",
+   "title": "morluto/jacobian",
+   "url": "https://github.com/morluto/jacobian",
+   "ts": 1784797725,
+   "metric": "52 stars",
+   "blurb": "Pure mathematics for agents: search for examples and counterexamples, compute exactly, and independently check what a result proves.",
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "x",
+   "title": "We've just added several new...",
+   "url": "https://x.com/i/status/2080009523952263295",
+   "ts": 1784747889,
+   "metric": "@ClaudeDevs",
+   "blurb": null,
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "github",
+   "title": "makecindy/cindy",
+   "url": "https://github.com/makecindy/cindy",
+   "ts": 1784742574,
+   "metric": "2,116 stars",
+   "blurb": "Consider it done. The open-source AI agent that works out of the box \u00b7 \u60f3\u5230\uff0c\u5c31\u80fd\u505a\u5230\u3002\u5f00\u6e90\u3001\u5f00\u7bb1\u5373\u7528\u7684 AI Agent\u3002",
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "hn",
+   "title": "Show HN: Yorishiro \u2013 a macOS terminal where AI agents live",
+   "url": "https://github.com/sktkkoo/Yorishiro",
+   "ts": 1784734396,
+   "metric": "42 points",
+   "blurb": null,
+   "extra_url": "https://news.ycombinator.com/item?id=49008434",
+   "extra_label": "13 comments"
+  },
+  {
+   "source": "hn",
+   "title": "Show HN: Bento - An entire PowerPoint in one HTML file (edit+view+data+collab)",
+   "url": "https://bento.page/slides/",
+   "ts": 1784733563,
+   "metric": "1033 points",
+   "blurb": null,
+   "extra_url": "https://news.ycombinator.com/item?id=49008211",
+   "extra_label": "239 comments"
+  },
+  {
+   "source": "hn",
+   "title": "Show HN: Trifle \u2013 Open-source analytics that stores answers, not events",
+   "url": "https://trifle.io/",
+   "ts": 1784731150,
+   "metric": "49 points",
+   "blurb": null,
+   "extra_url": "https://news.ycombinator.com/item?id=49007574",
+   "extra_label": "17 comments"
+  },
+  {
+   "source": "github",
+   "title": "crabbuild/compass",
+   "url": "https://github.com/crabbuild/compass",
+   "ts": 1784705939,
+   "metric": "133 stars",
+   "blurb": "Native, local-first knowledge graph engine for code and project artifacts\u2014inspired by Graphify, built in Rust, and evolving beyond it.",
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "github",
+   "title": "yanhua1010/self-media-content-workflow",
+   "url": "https://github.com/yanhua1010/self-media-content-workflow",
+   "ts": 1784701217,
+   "metric": "373 stars",
+   "blurb": "\u901a\u7528\u3001\u6a21\u5757\u5316\u7684\u81ea\u5a92\u4f53\u5185\u5bb9\u751f\u4ea7\u4e0e\u7ecf\u8425 Skills / A modular, tool-agnostic self-media content skill suite",
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "hn",
+   "title": "I graded 36 popular MCP servers on agent usability. A third got a D or F",
+   "url": "https://tengli.dev/posts/mcp-servers-failing-agents.html",
+   "ts": 1784699510,
+   "metric": "32 points",
+   "blurb": null,
+   "extra_url": "https://news.ycombinator.com/item?id=49002358",
+   "extra_label": "10 comments"
+  },
+  {
+   "source": "github",
+   "title": "Tiger3807861189/J-Space-Cognition-Suite-V3.6",
+   "url": "https://github.com/Tiger3807861189/J-Space-Cognition-Suite-V3.6",
+   "ts": 1784680464,
+   "metric": "1,005 stars",
+   "blurb": "J-Space Cognition Suite V3.6 - AI cognitive-enhancement Skills based on Anthropic's J-space global workspace research. | \u54d4\u54e9\u54d4\u54e9\uff1aTiger380 (UID 3494375382321675) \u2014 https://space.bilibili.com/3494375382321675",
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "anthropic",
+   "title": "Research A research agenda for the Economic Futures Research Fund",
+   "url": "https://www.anthropic.com/news/economic-futures-research-fund-agenda",
+   "ts": 1784678400,
+   "metric": "Economic",
+   "blurb": null,
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "anthropic",
+   "title": "Ask Claude about the Anthropic Economic Index",
+   "url": "https://www.anthropic.com/news/anthropic-economic-index-connector",
+   "ts": 1784678400,
+   "metric": "Product",
+   "blurb": null,
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "hn",
+   "title": "Show HN: CodeAlmanac \u2013 Karpathy-style codebase wiki from your conversations",
+   "url": "https://github.com/AlmanacCode/codealmanac/",
+   "ts": 1784653921,
+   "metric": "60 points",
+   "blurb": null,
+   "extra_url": "https://news.ycombinator.com/item?id=48995181",
+   "extra_label": "21 comments"
+  },
+  {
+   "source": "x",
+   "title": "New in Claude Cowork: teach Claude a...",
+   "url": "https://x.com/i/status/2079595988998554047",
+   "ts": 1784649295,
+   "metric": "@claudeai",
+   "blurb": null,
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "github",
+   "title": "QoderAI/better-harness",
+   "url": "https://github.com/QoderAI/better-harness",
+   "ts": 1784637035,
+   "metric": "1,886 stars",
+   "blurb": "Better Harness turns project and session evidence into loop-level insights, prioritized improvements, and verifiable next steps\u2014inside the coding agent you already use.",
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "github",
+   "title": "Jakubantalik/thinking-orbs",
+   "url": "https://github.com/Jakubantalik/thinking-orbs",
+   "ts": 1784617313,
+   "metric": "2,511 stars",
+   "blurb": "Dotted thought-orb loading indicators for AI & agent UIs, 9 tuned types, two sizes, auto dark/light",
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "hn",
+   "title": "ANSI escape injection in MCP servers: Hidden from humans, visible to AI",
+   "url": "https://brightsec.com/research/detecting-ansi-escape-sequence-injection-in-mcp-servers-with-dast/",
+   "ts": 1784617284,
+   "metric": "60 points",
+   "blurb": null,
+   "extra_url": "https://news.ycombinator.com/item?id=48989006",
+   "extra_label": "36 comments"
+  },
+  {
+   "source": "github",
+   "title": "patsnap/patent-literature-search-mcp",
+   "url": "https://github.com/patsnap/patent-literature-search-mcp",
+   "ts": 1784613460,
+   "metric": "75 stars",
+   "blurb": "Search global patents across WIPO, EPO, USPTO, CNIPA, JPO, KIPO and other authorities, together with scientific literature from PubMed, arXiv, Nature, Science and other major sources using natural-language, semantic, keyword and structured search.",
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "anthropic",
+   "title": "Anthropic is donating another $20 million to Public First Action",
+   "url": "https://www.anthropic.com/news/donation-public-first-action",
+   "ts": 1784592000,
+   "metric": "Announcements",
+   "blurb": null,
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "github",
+   "title": "Kritt-ai/open-kritt",
+   "url": "https://github.com/Kritt-ai/open-kritt",
+   "ts": 1784579184,
+   "metric": "1,898 stars",
+   "blurb": "Open-source, self-hosted AI vulnerability research tool that orchestrates agents to find and validate security issues in code.",
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "hn",
+   "title": "Show HN: DeepSQL \u2013 A self-hostable DBA agent for Postgres and MySQL",
+   "url": "https://deepsql.ai/",
+   "ts": 1784561540,
+   "metric": "52 points",
+   "blurb": null,
+   "extra_url": "https://news.ycombinator.com/item?id=48980286",
+   "extra_label": "35 comments"
+  },
+  {
+   "source": "github",
+   "title": "MaxFreedomPollard/Compartment",
+   "url": "https://github.com/MaxFreedomPollard/Compartment",
+   "ts": 1784555036,
+   "metric": "604 stars",
+   "blurb": "Encrypted, fully offline agentic memory. One click install, GUI w/ memory map, all OS and agents. Superior memory creation, storage and retrieval.",
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "github",
+   "title": "TryCaspian/caspian-sdk",
+   "url": "https://github.com/TryCaspian/caspian-sdk",
+   "ts": 1784544476,
+   "metric": "804 stars",
+   "blurb": "Agent communication SDK. The open-source agent communication layer for AI agents \u2014 email, WhatsApp, Slack, Discord, Telegram, SMS. Python & TypeScript.",
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "github",
+   "title": "dashaworks/share-as-link-skill",
+   "url": "https://github.com/dashaworks/share-as-link-skill",
+   "ts": 1784539382,
+   "metric": "94 stars",
+   "blurb": "Claude Code & Codex skill: say \"share this as a link\" and any AI output \u2014 chat, artifact, or markdown \u2014 becomes a live public URL in ~10 seconds, with document tracking (aggregate view counts). A lightweight DocSend alternative for the simple case. Publishes via the ReportRoom MCP.",
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "github",
+   "title": "pazo01/awesome-cyber-ai-arsenal",
+   "url": "https://github.com/pazo01/awesome-cyber-ai-arsenal",
+   "ts": 1784471145,
+   "metric": "165 stars",
+   "blurb": "A curated collection of offensive, defensive and AI/LLM security tools.",
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "github",
+   "title": "Vincentwei1021/video-shotcraft",
+   "url": "https://github.com/Vincentwei1021/video-shotcraft",
+   "ts": 1784461481,
+   "metric": "5,321 stars",
+   "blurb": "AI video skill for Claude Code & Codex \u2014 cinematic product videos with Remotion: 152 shot recipe cards, 209 motion previews, a production-ready template",
+   "extra_url": null,
+   "extra_label": null
+  },
+  {
+   "source": "hn",
+   "title": "Claude Code uses Bun written in Rust now",
+   "url": "https://simonwillison.net/2026/Jul/19/claude-code-in-bun-in-rust/",
+   "ts": 1784455403,
+   "metric": "608 points",
+   "blurb": null,
+   "extra_url": "https://news.ycombinator.com/item?id=48966569",
+   "extra_label": "853 comments"
+  },
+  {
+   "source": "hn",
+   "title": "Anthropic runs large-scale code migrations with Claude Code",
+   "url": "https://claude.com/blog/ai-code-migration",
+   "ts": 1784449875,
+   "metric": "36 points",
+   "blurb": null,
+   "extra_url": "https://news.ycombinator.com/item?id=48966044",
+   "extra_label": "32 comments"
+  },
+  {
+   "source": "github",
+   "title": "Prism-Shadow/penguin-harness",
+   "url": "https://github.com/Prism-Shadow/penguin-harness",
+   "ts": 1784430921,
+   "metric": "1,420 stars",
+   "blurb": "\ud83d\udc27 Harness for RSI. Let AI Build AI",
+   "extra_url": null,
+   "extra_label": null
+  }
+ ]
+}
