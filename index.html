@@ -343,6 +343,9 @@
     <div class="group" id="windows">
       <span class="glabel">Window</span>
     </div>
+    <div class="group" id="sorts">
+      <span class="glabel">Sort</span>
+    </div>
   </nav>
 
   <main class="ledger" id="ledger"></main>
@@ -372,14 +375,39 @@
     { days: 7, label: "7 days" },
     { days: 30, label: "30 days" },
   ];
+  // Trending = metric weighted by recency (HN-style gravity), so a hot
+  // last-hour item can outrank an older item with a bigger raw count.
+  const SORTS = [
+    { key: "latest", label: "Latest", cmp: (a, b) => b.ts - a.ts },
+    {
+      key: "trending",
+      label: "Trending",
+      cmp: (a, b) => trendScore(b) - trendScore(a),
+    },
+    {
+      key: "top",
+      label: "Top",
+      cmp: (a, b) => metricNum(b.metric) - metricNum(a.metric),
+    },
+  ];
 
   const feed = JSON.parse(
     document.getElementById("feed").textContent.replaceAll("/*DATA*/", "")
   );
   const items = feed.items;
 
+  const metricNum = (metric) => {
+    const m = String(metric ?? "").match(/[\d,]+/);
+    return m ? parseInt(m[0].replace(/,/g, ""), 10) : 0;
+  };
+  const trendScore = (i) => {
+    const ageHours = (feed.generated - i.ts) / 3600;
+    return metricNum(i.metric) / Math.pow(ageHours + 2, 1.5);
+  };
+
   let active = new Set(Object.keys(SOURCES));
   let windowDays = 7;
+  let sortKey = "latest";
 
   // Feed content is third-party text &mdash; escape before it reaches innerHTML.
   const esc = (s) =>
@@ -397,11 +425,13 @@
   };
 
   const visible = () =>
-    items.filter(
-      (i) =>
-        active.has(i.source) &&
-        i.ts >= feed.generated - windowDays * 86400
-    );
+    items
+      .filter(
+        (i) =>
+          active.has(i.source) &&
+          i.ts >= feed.generated - windowDays * 86400
+      )
+      .sort(SORTS.find((s) => s.key === sortKey).cmp);
 
   function renderChips() {
     const src = document.getElementById("sources");
@@ -437,6 +467,22 @@
       b.dataset.days = w.days;
       win.appendChild(b);
     });
+
+    const sorts = document.getElementById("sorts");
+    SORTS.forEach((s) => {
+      const b = document.createElement("button");
+      b.className = "chip";
+      b.type = "button";
+      b.textContent = s.label;
+      b.setAttribute("aria-pressed", String(s.key === sortKey));
+      b.onclick = () => {
+        sortKey = s.key;
+        syncChips();
+        render();
+      };
+      b.dataset.sort = s.key;
+      sorts.appendChild(b);
+    });
   }
 
   function syncChips() {
@@ -445,6 +491,9 @@
     );
     document.querySelectorAll("#windows .chip").forEach((b) =>
       b.setAttribute("aria-pressed", String(Number(b.dataset.days) === windowDays))
+    );
+    document.querySelectorAll("#sorts .chip").forEach((b) =>
+      b.setAttribute("aria-pressed", String(b.dataset.sort === sortKey))
     );
   }
 
