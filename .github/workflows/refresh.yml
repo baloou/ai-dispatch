@@ -43,6 +43,9 @@ jobs:
 
       - name: Collect
         run: python3 fetch.py
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
 
       - uses: actions/upload-pages-artifact@v3
         with:

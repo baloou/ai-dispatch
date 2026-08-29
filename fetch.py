@@ -7,7 +7,9 @@ you work day to day, not general AI commentary.
 Run:  python3 fetch.py
 """
 
+import html
 import json
+import os
 import re
 import subprocess
 import sys
@@ -35,6 +37,13 @@ GITHUB_QUERIES = [
 GITHUB_MIN_STARS = 50
 
 UA = {"User-Agent": "ai-dispatch/1.0"}
+
+# The last run's file, still live while this run computes the new one — so
+# "new since yesterday" needs no committed state.
+PAGES_DATA = "https://baloou.github.io/AI-Update-Dashboard/data.json"
+TG_MAX_ITEMS = 10
+SOURCE_LABEL = {"hn": "HN", "github": "GitHub", "anthropic": "Anthropic",
+                "x": "X"}
 
 
 def get(url, headers=None):
@@ -179,6 +188,53 @@ def fetch_x():
     return out
 
 
+def _message(new):
+    """Telegram HTML for the day's new items. Pure, so the selfcheck can read it."""
+    lines = [f"<b>{len(new)} new in AI dispatch</b>"]
+    for i in new[:TG_MAX_ITEMS]:
+        src = SOURCE_LABEL.get(i["source"], i["source"])
+        tail = f" — {html.escape(i['metric'])}" if i.get("metric") else ""
+        lines.append(f'{src}: <a href="{html.escape(i["url"], quote=True)}">'
+                     f'{html.escape(i["title"])}</a>{tail}')
+    if len(new) > TG_MAX_ITEMS:
+        lines.append(f"…and {len(new) - TG_MAX_ITEMS} more.")
+    return "\n\n".join(lines)
+
+
+def notify(items):
+    """Send items not present in the previously published data.json.
+
+    Silent when: creds unset (local runs), the previous file is unreachable
+    (a first run would otherwise dump all 30 days), or nothing is new.
+    """
+    token, chat = os.environ.get("TELEGRAM_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
+    if not (token and chat):
+        print("telegram: no creds, skipping")
+        return
+    try:
+        old = {i["url"] for i in json.loads(get(PAGES_DATA))["items"]}
+    except Exception as e:
+        print(f"telegram: no previous data.json ({e}), skipping", file=sys.stderr)
+        return
+    new = [i for i in items if i["url"] not in old]
+    if not new:
+        print("telegram: nothing new")
+        return
+    body = json.dumps({
+        "chat_id": chat, "text": _message(new), "parse_mode": "HTML",
+        "disable_web_page_preview": True,
+    }).encode()
+    req = urllib.request.Request(
+        f"https://api.telegram.org/bot{token}/sendMessage",
+        data=body, headers={**UA, "Content-Type": "application/json"})
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            r.read()
+        print(f"telegram: sent {len(new)} items")
+    except Exception as e:
+        print(f"telegram: send failed: {e}", file=sys.stderr)
+
+
 def main():
     items = []
     for name, fn in [("hn", fetch_hn), ("github", fetch_github),
@@ -199,6 +255,7 @@ def main():
         json.dump(payload, f, indent=1)
     print(f"wrote data.json: {len(unique)} items")
     inject(payload)
+    notify(unique)
 
 
 def inject(payload):
@@ -226,6 +283,14 @@ def _selfcheck():
     assert set(it) == {"source", "title", "url", "ts", "metric", "blurb",
                        "extra_url", "extra_label"}, "shape drifted"
     # every fetcher must emit this exact shape or the page silently drops fields
+    # the diff/format path is the only new logic; check escaping and the cap
+    items = [item("hn", f"T{n} & <b>", f"https://x/{n}", 1, metric="9 points")
+             for n in range(TG_MAX_ITEMS + 3)]
+    msg = _message(items)
+    assert "T0 &amp; &lt;b&gt;" in msg, "title not escaped"
+    assert msg.count("<a href=") == TG_MAX_ITEMS, "item cap not applied"
+    assert "and 3 more" in msg, "overflow not reported"
+    assert len(msg) < 4096, "over Telegram message limit"
     print("selfcheck ok")
 
 
